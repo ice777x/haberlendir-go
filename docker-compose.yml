@@ -1,0 +1,13 @@
+services:
+  haberlendir_db:
+    container_name: haberlendir_db
+    image: postgres:latest
+    environment:
+      POSTGRES_DB: haberlendir
+      POSTGRES_USER: ice777x
+      POSTGRES_PASSWORD: ice777x1
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - ./haberlendir_db:/var/lib/postgresql/data
